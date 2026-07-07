@@ -218,6 +218,8 @@ for(uidx in uids){
              4  * 10^((L_den_eve + 5) / 10) +
              8  * 10^((L_den_nig + 10) / 10))
       ),
+      startdate = min(date(datetime)),
+      enddate = max(date(datetime)),
       
       .groups = "drop"
     ) |>
@@ -328,7 +330,8 @@ for(uidx in uids){
              4  * 10^((L_den_eve_corr + 5) / 10) +
              8  * 10^((L_den_nig_corr + 10) / 10))
       ),
-      
+      startdate = min(date(datetime)),
+      enddate = max(date(datetime)),
       .groups = "drop"
     ) |>
     mutate(uid = uidx)
@@ -367,12 +370,15 @@ for(uidx in uids){
         idx <- x_NS >= K
         sum(x_energy[idx], na.rm = TRUE) / sum(x_energy, na.rm = TRUE)
       },
+      startdate = min(date(datetime)),
+      enddate = max(date(datetime)),
+      
         .groups = "drop"
     ) |>
     mutate(uid = uidx)
   
   noise_ind_hourly.corr <- noise_ind_hourly.corr%>%select(dow, hour, L_Aeq_1h, IR_1h, uid, contains("outlier"))
-  noise_ind_weekly.corr <- cbind(laeq_indicators%>%select(-c("uid")), IR_indicators)
+  noise_ind_weekly.corr <- cbind(laeq_indicators%>%select(-c("uid", "startdate", "enddate")), IR_indicators)
   
   noise_data_hourly_corr <- rbind(noise_data_hourly_corr, noise_ind_hourly.corr)
   noise_data_weekly_corr <- rbind(noise_data_weekly_corr, noise_ind_weekly.corr)

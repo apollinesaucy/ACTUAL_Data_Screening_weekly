@@ -196,13 +196,271 @@ Dropped observations: 11
 [1] 0.001909722
 Percentage missing values (weekly) after removing outliers: 0.001909722 
 Dropped hourly values based on Tuckey's plots (Laqe): 5 
-Dropped observatiRStudioGD 
-        2 
-RStudioGD 
-        2 
-RStudioGD 
-        2 
-wrote 2.70kB in  0s, 708.05MB/s                                                                                                                                                                                                          wrote 1.00TB in  0s, 55.19TB/s                                                                                                                                                                                                          wrote 3.46kB in  0s, 1.82GB/swrote 1.00TB in  0s, 3.13PB/s                                                                                                                                                                                                          wrote 3.35kB in  0s, 1.76GB/swrote 1.00TB in  0s, 57.31TB/s                                                                                                                                                                                                          wrote 3.46kB in  0s, 1.21GB/swrote 1.00TB in  0s, 3.09PB/s                                                                                                                                                                                                          indexing week_2_IB_RAW_data_unclean.csv [=====================================================================================----------------------------------------------------------] 1.88TB/s, eta:  0sindexing week_2_IB_RAW_data_unclean.csv [===============================================================================================================================================] 4.98GB/s, eta:  0s                                                                                                                                                                                                            indexing redcap_all.csv [===============================================================================================================================================================] 2.06TB/s, eta:  0s                                                                                                                                                                                                            indexing redcap_all.csv [===============================================================================================================================================================] 7.28GB/s, eta:  0s                                                                                                                                                                                                            wrote 2.69kB in  0s, 664.67MB/s                                                                                                                                                                                                          wrote 1.00TB in  0s, 53.38TB/s                                                                                                                                                                                                          wrote 3.45kB in  0s, 1.11GB/swrote 1.00TB in  0s, 2.05PB/s                                                                                                                                                                                                          wrote 3.34kB in  0s, 1.17GB/swrote 1.00TB in  0s, 55.31TB/s                                                                                                                                                                                                          wrote 3.47kB in  0s, 1.21GB/swrote 1.00TB in  0s, 2.72PB/s                                                                                                                                                                                                          indexing week_3_IB_RAW_data_unclean.csv [======================================================---------------------------------------------------------------------------------------] 947.41GB/s, eta:  0sindexing week_3_IB_RAW_data_unclean.csv [===============================================================================================================================================] 2.67GB/s, eta:  0s                                                                                                                                                                                                            indexing redcap_all.csv [===============================================================================================================================================================] 2.92TB/s, eta:  0s                                                                                                                                                                                                            indexing redcap_all.csv [===============================================================================================================================================================] 2.57GB/s, eta:  0s                                                                                                                                                                                                            wrote 2.59kB in  0s, 904.57MB/s                                                                                                                                                                                                          wrote 1.00TB in  0s, 53.65TB/s                                                                                                                                                                                                          wrote 3.45kB in  0s, 1.81GB/swrote 1.00TB in  0s, 2.82PB/s                                                                                                                                                                                                          wrote 3.22kB in  0s, 2.70GB/swrote 1.00TB in  0s, 53.43TB/s                                                                                                                                                                                                          wrote 3.46kB in  0s, 1.11GB/swrote 1.00TB in  0s, 2.72PB/s                                                                                                                                                                                                          indexing week_4_IB_RAW_data_unclean.csv [=---------------------------------------------------------------------------------------------------------------------------------------------] 39.37GB/s, eta:  0sindexing week_4_IB_RAW_data_unclean.csv [=================================================================================================================----------------------------] 108.33MB/s, eta:  0sindexing week_4_IB_RAW_data_unclean.csv [==============================================================================================================================---------------] 114.86MB/s, eta:  0sindexing week_4_IB_RAW_data_unclean.csv [=========================================================================================================================================----] 119.03MB/s, eta:  0sindexing week_4_IB_RAW_data_unclean.csv [=============================================================================================================================================] 118.87MB/s, eta:  0s                                                                                                                                                                                                            indexing redcap_all.csv [===============================================================================================================================================================] 2.92TB/s, eta:  0s                                                                                                                                                                                                            indexing redcap_all.csv [===============================================================================================================================================================] 6.58GB/s, eta:  0s                                                                                                                                                                                                            wrote 2.65kB in  0s, 924.49MB/s                                                                                                                                                                                                          wrote 1.00TB in  0s, 54.10TB/s                                                                                                                                                                                                          wrote 3.45kB in  0s, 1.81GB/swrote 1.00TB in  0s, 2.83PB/s                                                                                                                                                                                                          wrote 3.29kB in  0s, 656.31MB/s                                                                                                                                                                                                          wrote 1.00TB in  0s, 47.72TB/s                                                                                                                                                                                                          wrote 3.45kB in  0s, 1.21GB/swrote 1.00TB in  0s, 2.97PB/s                                                                                                                                                                                                          s: 0 
+Dropped observations based on Tuckey's plots (Laqe): 300 
+Dropped hourly values based on Tuckey's plots (IR): 10 
+Dropped observations based on Tuckey's plots (IR): 600 
+[1] "ACT022P"
+[1] 0
+Percentage missing values (weekly): 0 
+Dropped observations: 0 
+[1] 0
+Percentage missing values (weekly) after removing outliers: 0 
+Dropped hourly values based on Tuckey's plots (Laqe): 5 
+Dropped observations based on Tuckey's plots (Laqe): 300 
+Dropped hourly values based on Tuckey's plots (IR): 3 
+Dropped observations based on Tuckey's plots (IR): 180 
+[1] "ACT023X"
+[1] 0
+Percentage missing values (weekly): 0 
+Dropped observations: 1 
+[1] 0.0001736111
+Percentage missing values (weekly) after removing outliers: 0.0001736111 
+Dropped hourly values based on Tuckey's plots (Laqe): 7 
+Dropped observations based on Tuckey's plots (Laqe): 420 
+Dropped hourly values based on Tuckey's plots (IR): 5 
+Dropped observations based on Tuckey's plots (IR): 300 
+[1] "ACT024G"
+[1] 0
+Percentage missing values (weekly): 0 
+Dropped observations: 7 
+[1] 0.001215278
+Percentage missing values (weekly) after removing outliers: 0.001215278 
+Dropped hourly values based on Tuckey's plots (Laqe): 3 
+Dropped observations based on Tuckey's plots (Laqe): 180 
+Dropped hourly values based on Tuckey's plots (IR): 5 
+Dropped observations based on Tuckey's plots (IR): 300 
+[1] "ACT025K"
+[1] NaN
+Percentage missing values (weekly): NaN 
+[1] "ACT026T"
+[1] 0
+Percentage missing values (weekly): 0 
+Dropped observations: 11 
+[1] 0.001909722
+Percentage missing values (weekly) after removing outliers: 0.001909722 
+Dropped hourly values based on Tuckey's plots (Laqe): 4 
+Dropped observations based on Tuckey's plots (Laqe): 240 
+Dropped hourly values based on Tuckey's plots (IR): 2 
+Dropped observations based on Tuckey's plots (IR): 120 
+[1] "ACT027P"
+[1] 0
+Percentage missing values (weekly): 0 
+Dropped observations: 1 
+[1] 0.0001736111
+Percentage missing values (weekly) after removing outliers: 0.0001736111 
+Dropped hourly values based on Tuckey's plots (Laqe): 6 
+Dropped observations based on Tuckey's plots (Laqe): 360 
+Dropped hourly values based on Tuckey's plots (IR): 8 
+Dropped observations based on Tuckey's plots (IR): 480 
+[1] "ACT028W"
+[1] 0
+Percentage missing values (weekly): 0 
+Dropped observations: 0 
+[1] 0
+Percentage missing values (weekly) after removing outliers: 0 
+Dropped hourly values based on Tuckey's plots (Laqe): 3 
+Dropped observations based on Tuckey's plots (Laqe): 180 
+Dropped hourly values based on Tuckey's plots (IR): 11 
+Dropped observations based on Tuckey's plots (IR): 660 
+[1] "ACT030M"
+[1] 0
+Percentage missing values (weekly): 0 
+Dropped observations: 20 
+[1] 0.003472222
+Percentage missing values (weekly) after removing outliers: 0.003472222 
+Dropped hourly values based on Tuckey's plots (Laqe): 3 
+Dropped observations based on Tuckey's plots (Laqe): 180 
+Dropped hourly values based on Tuckey's plots (IR): 7 
+Dropped observations based on Tuckey's plots (IR): 420 
+[1] "ACT031S"
+[1] 0
+Percentage missing values (weekly): 0 
+Dropped observations: 6 
+[1] 0.001041667
+Percentage missing values (weekly) after removing outliers: 0.001041667 
+Dropped hourly values based on Tuckey's plots (Laqe): 3 
+Dropped observations based on Tuckey's plots (Laqe): 180 
+Dropped hourly values based on Tuckey's plots (IR): 5 
+Dropped observations based on Tuckey's plots (IR): 300 
+[1] "ACT032V"
+[1] 0
+Percentage missing values (weekly): 0 
+Dropped observations: 0 
+[1] 0
+Percentage missing values (weekly) after removing outliers: 0 
+Dropped hourly values based on Tuckey's plots (Laqe): 4 
+Dropped observations based on Tuckey's plots (Laqe): 240 
+Dropped hourly values based on Tuckey's plots (IR): 6 
+Dropped observations based on Tuckey's plots (IR): 360 
+[1] "ACT033H"
+[1] 0
+Percentage missing values (weekly): 0 
+Dropped observations: 4 
+[1] 0.0006944444
+Percentage missing values (weekly) after removing outliers: 0.0006944444 
+Dropped hourly values based on Tuckey's plots (Laqe): 3 
+Dropped observations based on Tuckey's plots (Laqe): 180 
+Dropped hourly values based on Tuckey's plots (IR): 4 
+Dropped observations based on Tuckey's plots (IR): 240 
+[1] "ACT035F"
+[1] "ACT036J"
+[1] 0
+Percentage missing values (weekly): 0 
+Dropped observations: 27 
+[1] 0.0046875
+Percentage missing values (weekly) after removing outliers: 0.0046875 
+Dropped hourly values based on Tuckey's plots (Laqe): 7 
+Dropped observations based on Tuckey's plots (Laqe): 420 
+Dropped hourly values based on Tuckey's plots (IR): 6 
+Dropped observations based on Tuckey's plots (IR): 360 
+[1] "ACT037S"
+[1] 0
+Percentage missing values (weekly): 0 
+Dropped observations: 0 
+[1] 0
+Percentage missing values (weekly) after removing outliers: 0 
+Dropped hourly values based on Tuckey's plots (Laqe): 8 
+Dropped observations based on Tuckey's plots (Laqe): 480 
+Dropped hourly values based on Tuckey's plots (IR): 7 
+Dropped observations based on Tuckey's plots (IR): 420 
+[1] "ACT038Y"
+[1] 0
+Percentage missing values (weekly): 0 
+Dropped observations: 13 
+[1] 0.002256944
+Percentage missing values (weekly) after removing outliers: 0.002256944 
+Dropped hourly values based on Tuckey's plots (Laqe): 5 
+Dropped observations based on Tuckey's plots (Laqe): 300 
+Dropped hourly values based on Tuckey's plots (IR): 6 
+Dropped observations based on Tuckey's plots (IR): 360 
+[1] "ACT039Z"
+[1] 0
+Percentage missing values (weekly): 0 
+Dropped observations: 36 
+[1] 0.00625
+Percentage missing values (weekly) after removing outliers: 0.00625 
+Dropped hourly values based on Tuckey's plots (Laqe): 4 
+Dropped observations based on Tuckey's plots (Laqe): 240 
+Dropped hourly values based on Tuckey's plots (IR): 9 
+Dropped observations based on Tuckey's plots (IR): 540 
+[1] "ACT040T"
+[1] 0
+Percentage missing values (weekly): 0 
+Dropped observations: 25 
+[1] 0.004340278
+Percentage missing values (weekly) after removing outliers: 0.004340278 
+Dropped hourly values based on Tuckey's plots (Laqe): 6 
+Dropped observations based on Tuckey's plots (Laqe): 360 
+Dropped hourly values based on Tuckey's plots (IR): 5 
+Dropped observations based on Tuckey's plots (IR): 300 
+[1] "ACT041E"
+[1] 0
+Percentage missing values (weekly): 0 
+Dropped observations: 18 
+[1] 0.003125
+Percentage missing values (weekly) after removing outliers: 0.003125 
+Dropped hourly values based on Tuckey's plots (Laqe): 3 
+Dropped observations based on Tuckey's plots (Laqe): 180 
+Dropped hourly values based on Tuckey's plots (IR): 5 
+Dropped observations based on Tuckey's plots (IR): 300 
+[1] "ACT042D"
+[1] 0
+Percentage missing values (weekly): 0 
+Dropped observations: 0 
+[1] 0
+Percentage missing values (weekly) after removing outliers: 0 
+Dropped hourly values based on Tuckey's plots (Laqe): 12 
+Dropped observations based on Tuckey's plots (Laqe): 720 
+Dropped hourly values based on Tuckey's plots (IR): 6 
+Dropped observations based on Tuckey's plots (IR): 360 
+[1] "ACT043W"
+[1] 0
+Percentage missing values (weekly): 0 
+Dropped observations: 5 
+[1] 0.0008680556
+Percentage missing values (weekly) after removing outliers: 0.0008680556 
+Dropped hourly values based on Tuckey's plots (Laqe): 4 
+Dropped observations based on Tuckey's plots (Laqe): 240 
+Dropped hourly values based on Tuckey's plots (IR): 8 
+Dropped observations based on Tuckey's plots (IR): 480 
+[1] "ACT044Z"
+[1] 0
+Percentage missing values (weekly): 0 
+Dropped observations: 0 
+[1] 0
+Percentage missing values (weekly) after removing outliers: 0 
+Dropped hourly values based on Tuckey's plots (Laqe): 7 
+Dropped observations based on Tuckey's plots (Laqe): 420 
+Dropped hourly values based on Tuckey's plots (IR): 4 
+Dropped observations based on Tuckey's plots (IR): 240 
+[1] "ACT046N"
+[1] 0
+Percentage missing values (weekly): 0 
+Dropped observations: 1 
+[1] 0.0001736111
+Percentage missing values (weekly) after removing outliers: 0.0001736111 
+Dropped hourly values based on Tuckey's plots (Laqe): 7 
+Dropped observations based on Tuckey's plots (Laqe): 420 
+Dropped hourly values based on Tuckey's plots (IR): 5 
+Dropped observations based on Tuckey's plots (IR): 300 
+[1] "ACT047Q"
+[1] 0
+Percentage missing values (weekly): 0 
+Dropped observations: 72 
+[1] 0.0125
+Percentage missing values (weekly) after removing outliers: 0.0125 
+Dropped hourly values based on Tuckey's plots (Laqe): 4 
+Dropped observations based on Tuckey's plots (Laqe): 240 
+Dropped hourly values based on Tuckey's plots (IR): 5 
+Dropped observations based on Tuckey's plots (IR): 300 
+[1] "ACT048L"
+[1] "ACT049X"
+[1] 0
+Percentage missing values (weekly): 0 
+Dropped observations: 7 
+[1] 0.001215278
+Percentage missing values (weekly) after removing outliers: 0.001215278 
+Dropped hourly values based on Tuckey's plots (Laqe): 9 
+Dropped observations based on Tuckey's plots (Laqe): 540 
+Dropped hourly values based on Tuckey's plots (IR): 5 
+Dropped observations based on Tuckey's plots (IR): 300 
+[1] "ACT050K"
+[1] 0
+Percentage missing values (weekly): 0 
+Dropped observations: 84 
+[1] 0.01458333
+Percentage missing values (weekly) after removing outliers: 0.01458333 
+Dropped hourly values based on Tuckey's plots (Laqe): 6 
+Dropped observations based on Tuckey's plots (Laqe): 360 
+Dropped hourly values based on Tuckey's plots (IR): 9 
+Dropped observations based on Tuckey's plots (IR): 540 
+[1] "ACT051G"
+[1] "ACT052P"
+[1] 0
+Percentage missing values (weekly): 0 
+Dropped observations: 15 
+[1] 0.002604167
+Percentage missing values (weekly) after removing outliers: 0.002604167 
+Dropped hourly values based on Tuckey's plots (Laqe): 6 
+Dropped observations based on Tuckey's plots (Laqe): 360 
+Dropped hourly values based on Tuckey's plots (IR): 3 
+Dropped observations based on Tuckey's plots (IR): 180 
+[1] "ACT053J"
+[1] 0
+Percentage missing values (weekly): 0 
+Dropped observations: 8 
+[1] 0.001388889
+Percentage missing values (weekly) after removing outliers: 0.001388889 
+Dropped hourly values based on Tuckey's plots (Laqe): 8 
+Dropped observations based on Tuckey's plots (Laqe): 480 
+Dropped hourly values based on Tuckey's plots (IR): 9 
+Dropped observations based on Tuckey's plots (IR): 540 
+[1] "ACT054D"
+[1] 0
+Percentage missing values (weekly): 0 
+Dropped observations: 0 
+[1] 0
+Percentage missing values (weekly) after removing outliers: 0 
 Dropped hourly values based on Tuckey's plots (Laqe): 10 
 Dropped observations based on Tuckey's plots (Laqe): 600 
 Dropped hourly values based on Tuckey's plots (IR): 3 
